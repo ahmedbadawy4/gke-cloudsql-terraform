@@ -260,4 +260,4 @@ These are choices a reference setup makes. A production platform would change th
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Copyright 2026 Ahmed Badawy. Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only). You may use, change and share it under those terms, and if you run a changed version as a network service you must offer its source to the users of that service. See [LICENSE](LICENSE).
